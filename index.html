@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopKart — Online Shopping for Electronics, Fashion & More</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-top">
+      <!-- Brand Logo -->
+      <a href="#" class="logo">
+        Shop<span>Kart</span>
+        <small>Explore Plus ✦</small>
+      </a>
+
+      <!-- Search Bar -->
+      <form class="search-bar" action="#" method="get">
+        <select class="search-category" aria-label="Select category">
+          <option value="all">All</option>
+          <option value="electronics">Electronics</option>
+          <option value="fashion">Fashion</option>
+          <option value="mobiles">Mobiles</option>
+          <option value="home">Home &amp; Kitchen</option>
+        </select>
+        <input type="text" placeholder="Search for products, brands and more..." aria-label="Search products" />
+        <button type="submit" class="search-btn" aria-label="Search">🔍</button>
+      </form>
+
+      <!-- Header Actions -->
+      <nav class="header-actions" aria-label="User navigation">
+        <a href="#login" class="btn-login">Login</a>
+        <a href="#orders" class="action-link">Orders</a>
+        <a href="#cart" class="action-link cart-link">
+          🛒 Cart <span class="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Secondary Category Navigation Strip -->
+    <nav class="category-nav" aria-label="Product categories">
+      <div class="container category-nav-inner">
+        <a href="#deals">Today's Deals</a>
+        <a href="#electronics">Mobiles &amp; Tablets</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#fashion">Fashion</a>
+        <a href="#home">Home &amp; Kitchen</a>
+        <a href="#appliances">Appliances</a>
+        <a href="#beauty">Beauty</a>
+        <a href="#trending">Trending</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <span class="hero-tag">Mega Year-End Sale</span>
+          <h1>Big Savings on Tech, Fashion &amp; Essentials</h1>
+          <p>Up to <strong>60% OFF</strong> on top brands + Extra 10% instant bank discount.</p>
+          <a href="#deals" class="btn-primary">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORY HIGHLIGHTS ================= -->
+    <section class="container section">
+      <h2 class="section-title">Shop by Category</h2>
+      <div class="category-grid">
+        <a href="#electronics" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=200&q=80" alt="Mobiles" />
+          <span>Mobiles</span>
+        </a>
+        <a href="#electronics" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=200&q=80" alt="Laptops" />
+          <span>Laptops</span>
+        </a>
+        <a href="#fashion" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=200&q=80" alt="Fashion" />
+          <span>Fashion</span>
+        </a>
+        <a href="#electronics" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=200&q=80" alt="Audio" />
+          <span>Audio</span>
+        </a>
+        <a href="#home" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=200&q=80" alt="Home & Kitchen" />
+          <span>Home</span>
+        </a>
+        <a href="#appliances" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=200&q=80" alt="Watches" />
+          <span>Watches</span>
+        </a>
+        <a href="#beauty" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=200&q=80" alt="Beauty" />
+          <span>Beauty</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= DEALS OF THE DAY ================= -->
+    <section id="deals" class="container section">
+      <div class="section-header">
+        <h2 class="section-title">Deals of the Day</h2>
+        <a href="#deals" class="view-all">View All →</a>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <span class="discount-badge">25% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Wireless Headphones" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">ProSound Wireless Noise-Cancelling Headphones</h3>
+            <div class="rating">★★★★☆ <span>(1,248)</span></div>
+            <div class="price-row">
+              <span class="price">₹2,999</span>
+              <span class="old-price">₹3,999</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <span class="discount-badge">35% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Smart Watch" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">ChronoFit Minimalist Smart Watch (AMOLED)</h3>
+            <div class="rating">★★★★★ <span>(892)</span></div>
+            <div class="price-row">
+              <span class="price">₹3,249</span>
+              <span class="old-price">₹4,999</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <span class="discount-badge">20% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Running Shoes" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">StrideX Lightweight Sports Running Shoes</h3>
+            <div class="rating">★★★★☆ <span>(2,104)</span></div>
+            <div class="price-row">
+              <span class="price">₹1,999</span>
+              <span class="old-price">₹2,499</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <span class="discount-badge">18% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=80" alt="Smartphone" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Nova 5G Smartphone (8GB RAM, 128GB Storage)</h3>
+            <div class="rating">★★★★★ <span>(3,510)</span></div>
+            <div class="price-row">
+              <span class="price">₹17,999</span>
+              <span class="old-price">₹21,999</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TRENDING PRODUCTS ================= -->
+    <section id="trending" class="container section">
+      <div class="section-header">
+        <h2 class="section-title">Trending Products</h2>
+        <a href="#trending" class="view-all">View All →</a>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 5 -->
+        <article class="product-card">
+          <span class="discount-badge">15% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Ultrabook Laptop" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">AeroBook 14" Ultrabook (16GB RAM, 512GB SSD)</h3>
+            <div class="rating">★★★★★ <span>(640)</span></div>
+            <div class="price-row">
+              <span class="price">₹54,990</span>
+              <span class="old-price">₹64,990</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card">
+          <span class="discount-badge">40% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&q=80" alt="Laptop Backpack" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">UrbanCarry Water-Resistant Laptop Backpack</h3>
+            <div class="rating">★★★★☆ <span>(1,785)</span></div>
+            <div class="price-row">
+              <span class="price">₹899</span>
+              <span class="old-price">₹1,499</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card">
+          <span class="discount-badge">30% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80" alt="Cotton T-Shirt" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Classic 100% Cotton Crew Neck T-Shirt</h3>
+            <div class="rating">★★★★☆ <span>(930)</span></div>
+            <div class="price-row">
+              <span class="price">₹489</span>
+              <span class="old-price">₹699</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card">
+          <span class="discount-badge">22% OFF</span>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=500&q=80" alt="Sunglasses" />
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Polarized UV-Protection Aviator Sunglasses</h3>
+            <div class="rating">★★★★☆ <span>(512)</span></div>
+            <div class="price-row">
+              <span class="price">₹1,099</span>
+              <span class="old-price">₹1,399</span>
+            </div>
+            <button type="button" class="btn-cart">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= BRAND FEATURES STRIP ================= -->
+    <section class="features-strip">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <span class="feature-icon">🚚</span>
+          <div>
+            <h4>Free Delivery</h4>
+            <p>On orders above ₹499</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">↩️</span>
+          <div>
+            <h4>Easy Returns</h4>
+            <p>7-day hassle-free returns</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🔒</span>
+          <div>
+            <h4>Secure Payments</h4>
+            <p>UPI, Cards &amp; Net Banking</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🎧</span>
+          <div>
+            <h4>24/7 Support</h4>
+            <p>Dedicated help center</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>ABOUT</h4>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">About ShopKart</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <ul>
+          <li><a href="#">Payments</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Cancellation &amp; Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONSUMER POLICY</h4>
+        <ul>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SOCIAL</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">X (Twitter)</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ShopKart. Built with pure HTML5 &amp; CSS3 for Web Development Class.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
